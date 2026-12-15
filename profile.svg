@@ -1604,16 +1604,16 @@
 <rect x="1206" y="198" width="24" height="24" rx="4"/>
 </g>
 <text x="620" y="300" fill="#8f7276" font-size="15" font-weight="400" letter-spacing="2">GITHUB, AS IT IS TODAY</text>
-<text x="642" y="382" fill="#ff3b3b" font-size="34" font-weight="700">4</text>
+<text x="642" y="382" fill="#ff3b3b" font-size="34" font-weight="700">29</text>
 <text x="642" y="410" fill="#d6c8c8" font-size="14" font-weight="400">contributions in the last year</text>
-<text x="1012" y="382" fill="#ff3b3b" font-size="34" font-weight="700">1</text>
-<text x="1012" y="410" fill="#d6c8c8" font-size="14" font-weight="400">public repository</text>
+<text x="1012" y="382" fill="#ff3b3b" font-size="34" font-weight="700">3</text>
+<text x="1012" y="410" fill="#d6c8c8" font-size="14" font-weight="400">public repositories</text>
 <text x="642" y="498" fill="#ff3b3b" font-size="34" font-weight="700">0</text>
 <text x="642" y="526" fill="#d6c8c8" font-size="14" font-weight="400">followers</text>
 <text x="1012" y="498" fill="#ff3b3b" font-size="34" font-weight="700">0</text>
 <text x="1012" y="526" fill="#d6c8c8" font-size="14" font-weight="400">stars</text>
-<text x="644" y="636" fill="#d6c8c8" font-size="22" font-weight="700">tic-tac-toe</text>
-<text x="644" y="662" fill="#8f7276" font-size="15" font-weight="400">play against an AI opponent</text>
-<text x="644" y="690" fill="#ff3b3b" font-size="13" font-weight="400">HTML  -  created Oct 2026  -  public repo</text>
+<text x="644" y="636" fill="#d6c8c8" font-size="22" font-weight="700">no-distraction</text>
+<text x="644" y="662" fill="#8f7276" font-size="15" font-weight="400">hides page clutter and keeps the video  -  Firefox add-on</text>
+<text x="644" y="690" fill="#ff3b3b" font-size="13" font-weight="400">JavaScript  -  created Dec 2026  -  public repo</text>
 <text x="700" y="782" fill="#8f7276" font-size="13" font-weight="400" text-anchor="middle">github.com/adel2027  -  numbers above are the real ones from this account</text>
 </svg>

@@ -2,11 +2,11 @@
 
 Student, Faculty of Artificial Intelligence - Delta University for Science and Technology.
 
-![AR ADEL](profile.svg?v=3)
+![AR ADEL](profile.svg?v=4)
 
 **Projects**
 
-- [tic-tac-toe](https://github.com/adel2027/tic-tac-toe) - play against an AI opponent in the browser.
+- [no-distraction](https://github.com/adel2027/no-distraction) - Firefox add-on that hides page clutter and keeps the video.
 
 **About this card**
 
